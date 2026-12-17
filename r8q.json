@@ -1,13 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1797289119,
-      "filename": "DerpFest-v17-20261214-r8q-Unofficial.zip",
-      "id": "2ffab28285e4e92de439948b159798b1776018a788fad63d9e12de88c363c359",
+      "datetime": 1797481149,
+      "filename": "DerpFest-v17-20261217-r8q-Unofficial.zip",
+      "id": "8c6d7e556f1e57e854f2c214bb8fa139ff1e8ba2489e8cccd9764502d500112d",
       "romtype": "Unofficial",
-      "size": 3188641798,
-      "url": "https://github.com{DATUM}/DerpFest-v17-20261214-r8q-Unofficial.zip",
+      "size": 3188609958,
+      "url": "https://github.com",
       "version": "17"
     }
   ]
 }
+
