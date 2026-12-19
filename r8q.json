@@ -1,14 +1,2 @@
-{
-  "response": [
-    {
-      "datetime": 1797481149,
-      "filename": "DerpFest-v17-20261217-r8q-Unofficial.zip",
-      "id": "8c6d7e556f1e57e854f2c214bb8fa139ff1e8ba2489e8cccd9764502d500112d",
-      "romtype": "Unofficial",
-      "size": 3188609958,
-      "url": "https://github.com",
-      "version": "17"
-    }
-  ]
-}
 
+{"response":[{"datetime":1797689708,"filename":"DerpFest-v17-20261219-r8q-Unofficial.zip","id":"865009cc0cdee1262f100fd85425546291294744c6c215a0b84bfec03cd68f94","romtype":"Unofficial","size":3189607196,"url":"https://github.com/mitteldorf72-png/r8q-ota-/releases/download/20261219/DerpFest-v17-20261219-r8q-Unofficial.zip","version":"17"}]}
